@@ -31,7 +31,7 @@ accessModel:
   - rate-limits
   - security
   - sandbox
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/centene.png
 tags:
@@ -2908,6 +2908,16 @@ common:
     url: https://www.centene.com/news.html
   - type: MCPServerCandidate
     url: mcp/centene-mcp.yml
+  - type: UsageTerms
+    url: terms/centene-terms-of-service.yml
+  - type: DataProcessing
+    url: privacy/centene-privacy-policy.yml
+  - type: Attestations
+    url: compliance/centene-compliance.yml
+  - type: Eligibility
+    url: eligibility/centene-eligibility.yml
+  - type: DataLicense
+    url: data-license/centene-data-license.yml
 maintainers:
   - FN: Kin Lane
     email: kin@apievangelist.com
