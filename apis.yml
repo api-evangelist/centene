@@ -31,7 +31,7 @@ accessModel:
   - rate-limits
   - security
   - sandbox
-  generated: '2026-11-13'
+  generated: '2026-11-20'
   method: derived
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/centene.png
 tags:
@@ -2804,6 +2804,9 @@ apis:
   - type: Documentation
     url: https://partners.centene.com/apiDetail/b795fc7e-44ab-4e11-a99e-9f261c1d48e9
 common:
+  - type: CapabilityMap
+    url: capabilities/centene-capability-edges.yml
+    name: Centene Business Capability Map
   - type: Overlay
     url: overlays/centene-fhir-patient-access-overlay.yaml
   - type: AgentSkill
