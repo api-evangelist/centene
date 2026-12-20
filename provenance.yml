@@ -62,6 +62,9 @@ artifacts:
   kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -123,6 +126,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/centene-lifecycle.yml:
@@ -359,42 +365,216 @@ artifacts:
   openapi/centene-utilities-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/centene-allergy-intolerance-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-batchresultsacksubmittransaction-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-batchresultsretrievaltransaction-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-batchsubmitackretrievaltransaction-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-batchsubmittransaction-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-care-plan-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-careteam-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/centene-ccm-communication-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
   overlays/centene-ccm-sms-userresponse-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/centene-communication-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-condition-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-coverage-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-custom-mapping-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-custom-query-validator-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-device-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-diagnosticreport-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/centene-edi-core-realtime-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/centene-encounter-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-endpoint-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-explanationofbenefit-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-extract-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/centene-fhir-patient-access-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/centene-fhir-pdex-plan-net-api-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/centene-fhir-provider-directory-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/centene-genericbatchreceiptconfirmationtransaction-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-genericbatchretrievaltransaction-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-genericbatchsubmissiontransaction-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-geo-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-goal-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/centene-healow-health-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/centene-healthcare-service-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-immunization-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-insurance-plan-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-list-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-location-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-medication-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-medication-request-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-medicationknowledge-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-member-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-metadata-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-network-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-observation-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-organization-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-organizationaffiliation-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-patient-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/centene-pces-extract-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
   overlays/centene-pces-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/centene-practitioner-api-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-practitioner-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-practitioner-date-api-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-practitioner-network-api-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-practitioner-role-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-practitioner-search-api-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-procedure-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/centene-product-mapping-v2-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/centene-provenance-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-provider-api-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-provider-date-api-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-provider-network-api-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/centene-provider-rtr-demographics-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
   overlays/centene-provider-rtr-fhir-pdex-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/centene-provider-search-api-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/centene-provider-search-suggest-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/centene-query-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-query-v2-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-query-validator-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-questionnaireresponse-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-realtimetransaction-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-searchhealowmembercg-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/centene-utilities-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/centene-packages.yml:
     method: searched
     evidence: declared in the artifact
